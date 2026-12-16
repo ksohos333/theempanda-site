@@ -2,9 +2,9 @@
 <!--
   PAYMENT PORTAL — status:
     LIVE: bank transfer (Eurobank) via SEPA EPC QR + copy-IBAN.
-    HIDDEN until the Wise Wisetag link is pasted: card option.
+    HIDDEN until the Stripe Payment Link exists: card option.
     To enable the card option: uncomment the card section and replace
-    REPLACE_WISE_PAY_LINK with the Wisetag URL (wise.com/...).
+    REPLACE_STRIPE_PAYMENT_LINK with the buy.stripe.com URL.
 -->
 <html lang="en">
 <head>
@@ -53,13 +53,14 @@
       </div>
     </section>
 
-    <!-- Card section — hidden until a Wise Wisetag link is pasted.
-         To enable: uncomment and replace REPLACE_WISE_PAY_LINK with the Wisetag URL.
+    <!-- Card section — hidden until the Stripe Payment Link exists.
+         To enable: uncomment and replace REPLACE_STRIPE_PAYMENT_LINK with the buy.stripe.com URL.
     <section>
       <h2>Pay by card</h2>
-      <p>You pay on Wise's secure page &mdash; your card details never touch
-      this site.</p>
-      <p><a class="cta" href="REPLACE_WISE_PAY_LINK" rel="noopener noreferrer">Pay by card via Wise</a></p>
+      <p>Checkout is hosted by Stripe: card, Apple&nbsp;Pay, Google&nbsp;Pay or
+      Revolut&nbsp;Pay (where available). Your card details go to Stripe only
+      &mdash; never to this site.</p>
+      <p><a class="cta" href="REPLACE_STRIPE_PAYMENT_LINK" rel="noopener noreferrer">Pay by card with Stripe</a></p>
     </section>
     -->
 
