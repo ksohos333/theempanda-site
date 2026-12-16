@@ -3,7 +3,7 @@
 Public site for **theempanda** — geopolitics video editing with animated
 maps (Blender + QGIS).
 
-Live: **https://ksohos333.github.io/theempanda-site/** (GitHub Pages,
+Live: **https://theempanda.com/** (GitHub Pages, custom domain bought 2026-12-16;
 gh-pages branch; Vercel deploy remains optional for when a custom domain
 arrives — relative paths work on both).
 
