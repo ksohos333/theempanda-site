@@ -3,8 +3,9 @@
 Public site for **theempanda** — geopolitics video editing with animated
 maps (Blender + QGIS).
 
-Live: theempanda.vercel.app (free subdomain; a custom domain can be attached
-later — the site is a static build, nothing migrates).
+Live: **https://ksohos333.github.io/theempanda-site/** (GitHub Pages,
+gh-pages branch; Vercel deploy remains optional for when a custom domain
+arrives — relative paths work on both).
 
 ## What this is
 
