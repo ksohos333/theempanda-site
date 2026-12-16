@@ -9,7 +9,11 @@ arrives — relative paths work on both).
 
 ## What this is
 
-A single-page portfolio and services site plus a payment portal, in plain
+A single-page portfolio and services site (warm empanada-themed redesign:
+drifting empanada background, auto-scrolling video reel that pauses on hover,
+arrows, package cards deep-linking into the payment portal with amount and
+reference prefilled; booking uses calendly.com/ksohos — swap for a dedicated
+account in one edit if one is created) plus a payment portal, in plain
 HTML and CSS with no build step. No cookies, no analytics, no third-party
 scripts of our own. Video embeds use YouTube's no-cookie domain, so nothing
 loads from Google until a visitor presses play.
