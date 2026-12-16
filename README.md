@@ -1,0 +1,39 @@
+# theempanda-site
+
+Public site for **theempanda** — geopolitics video editing with animated
+maps (Blender + QGIS).
+
+Live: theempanda.vercel.app (free subdomain; a custom domain can be attached
+later — the site is a static build, nothing migrates).
+
+## What this is
+
+A single-page portfolio and services site plus a payment portal, in plain
+HTML and CSS with no build step. No cookies, no analytics, no third-party
+scripts of our own. Video embeds use YouTube's no-cookie domain, so nothing
+loads from Google until a visitor presses play.
+
+## Structure
+
+```text
+index.html      # landing: positioning, portfolio, packages, contact
+payment.html    # payment portal: SEPA EPC QR + IBAN, card option staged
+styles.css      # shared stylesheet
+js/qrcode.js    # vendored QR generator (qrcode-generator 1.4.4,
+                # Kazuhiko Arase, MIT) — self-hosted, no CDN
+```
+
+## Payment portal
+
+Bank transfer (Eurobank) is live: amount picker (€15/€30/€50/custom) plus a
+reference, rendering a SEPA EPC QR the payer's banking app can scan —
+generated entirely in the visitor's browser. Card option is staged in a
+comment; enable by replacing `REPLACE_WISE_PAY_LINK` with the Wise Wisetag
+URL and uncommenting (app: Home → EUR balance → Request → Anyone → Share).
+
+The card button and booking section (`REPLACE_CALENDLY_LINK`, for a second
+Calendly on konstantinos.sohos@gmail.com) are hidden until their links exist.
+
+## Deploying
+
+Push to GitHub; Vercel deploys. The repository carries no secrets.
