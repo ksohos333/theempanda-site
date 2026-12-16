@@ -32,9 +32,8 @@ js/qrcode.js    # vendored QR generator (qrcode-generator 1.4.4,
 
 Bank transfer (Eurobank) is live: amount picker (€15/€30/€50/custom) plus a
 reference, rendering a SEPA EPC QR the payer's banking app can scan —
-generated entirely in the visitor's browser. Card option is staged in a
-comment; enable by replacing `REPLACE_STRIPE_PAYMENT_LINK` with a Stripe
-Payment Link URL and uncommenting.
+generated entirely in the visitor's browser. Card option is LIVE via a
+Stripe Payment Link (2026-12-16).
 
 The card button and booking section (`REPLACE_CALENDLY_LINK`, for a second
 Calendly on konstantinos.sohos@gmail.com) are hidden until their links exist.

@@ -2,9 +2,7 @@
 <!--
   PAYMENT PORTAL — status:
     LIVE: bank transfer (Eurobank) via SEPA EPC QR + copy-IBAN.
-    HIDDEN until the Stripe Payment Link exists: card option.
-    To enable the card option: uncomment the card section and replace
-    REPLACE_STRIPE_PAYMENT_LINK with the buy.stripe.com URL.
+    LIVE: card option via Stripe Payment Link (2026-12-16).
 -->
 <html lang="en">
 <head>
@@ -55,16 +53,13 @@
       </div>
     </section>
 
-    <!-- Card section — hidden until the Stripe Payment Link exists.
-         To enable: uncomment and replace REPLACE_STRIPE_PAYMENT_LINK with the buy.stripe.com URL.
     <section>
       <h2>Pay by card</h2>
       <p>Checkout is hosted by Stripe: card, Apple&nbsp;Pay, Google&nbsp;Pay or
       Revolut&nbsp;Pay (where available). Your card details go to Stripe only
       &mdash; never to this site.</p>
-      <p><a class="cta" href="REPLACE_STRIPE_PAYMENT_LINK" rel="noopener noreferrer">Pay by card with Stripe</a></p>
+      <p><a class="cta" href="https://buy.stripe.com/cNicN64Df8PB6bK9k5ds402" rel="noopener noreferrer">Pay by card with Stripe</a></p>
     </section>
-    -->
 
     <section>
       <h2>Bank transfer (Eurobank)</h2>
@@ -84,8 +79,7 @@
       </div>
       <p class="note">Transfers within the eurozone usually arrive the same
       business day. Outside the EU, or no SEPA QR support in your banking
-      app? Write to me and we'll sort the payment out &mdash; card option
-      coming soon.</p>
+      app? Pay by card above, or write to me and we'll sort it out.</p>
     </section>
 
     <section>
